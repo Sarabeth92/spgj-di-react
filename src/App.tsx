@@ -1,10 +1,9 @@
-import { Header, Cart, Guitar, Footer } from './components';
+import { Header, Guitar, Footer } from './components';
 
 const App = () => {
   return (
     <>
       <Header />
-      <Cart />
 
       <main className="mx-auto mt-10 max-w-6xl px-4">
         <h2 className="text-center text-4xl font-black">Nuestra Colección</h2>
