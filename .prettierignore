@@ -2,4 +2,7 @@ dist
 node_modules
 coverage
 storybook-static
+docs/api
+playwright-report
+test-results
 package-lock.json

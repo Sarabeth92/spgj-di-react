@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { fn } from 'storybook/test';
 import { db } from '../../data/db';
 import { Header } from './Header';
 
@@ -9,6 +10,10 @@ const meta = {
   },
   args: {
     cart: [],
+    onIncrease: fn(),
+    onDecrease: fn(),
+    onRemove: fn(),
+    onClear: fn(),
   },
 } satisfies Meta<typeof Header>;
 
