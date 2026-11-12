@@ -1,22 +1,10 @@
 import { useEffect, useState } from 'react';
-import type { CartItem } from '../../types';
+import { useCartContext } from '../../context';
 import { Cart } from '../Cart';
 
-type HeaderProps = {
-  cart: CartItem[];
-  onIncrease: (id: CartItem['id']) => void;
-  onDecrease: (id: CartItem['id']) => void;
-  onRemove: (id: CartItem['id']) => void;
-  onClear: () => void;
-};
+export const Header = () => {
+  const { cart } = useCartContext();
 
-export const Header = ({
-  cart,
-  onIncrease,
-  onDecrease,
-  onRemove,
-  onClear,
-}: HeaderProps) => {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const itemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
@@ -82,14 +70,7 @@ export const Header = ({
             className="fixed inset-0 z-20 bg-black/50"
             onClick={() => setIsCartOpen(false)}
           ></div>
-          <Cart
-            cart={cart}
-            onClose={() => setIsCartOpen(false)}
-            onIncrease={onIncrease}
-            onDecrease={onDecrease}
-            onRemove={onRemove}
-            onClear={onClear}
-          />
+          <Cart onClose={() => setIsCartOpen(false)} />
         </>
       )}
     </header>
