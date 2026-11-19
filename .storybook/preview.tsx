@@ -1,4 +1,5 @@
 import type { Preview } from '@storybook/react-vite';
+import { createMemoryRouter, RouterProvider } from 'react-router';
 import { CartProvider } from '../src/context';
 import { CART_STORAGE_KEY } from '../src/hooks';
 
@@ -12,11 +13,19 @@ const preview: Preview = {
         CART_STORAGE_KEY,
         JSON.stringify(parameters.cart ?? [])
       );
-      return (
-        <CartProvider>
-          <Story />
-        </CartProvider>
-      );
+      if (parameters.router === false) return <Story />;
+
+      const router = createMemoryRouter([
+        {
+          path: '*',
+          element: (
+            <CartProvider>
+              <Story />
+            </CartProvider>
+          ),
+        },
+      ]);
+      return <RouterProvider router={router} />;
     },
   ],
   parameters: {
