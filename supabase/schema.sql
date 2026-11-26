@@ -13,6 +13,8 @@ create table public.guitars (
 -- Anyone can read the catalogue; nobody can write it from the browser (yet).
 alter table public.guitars enable row level security;
 
+grant select on public.guitars to anon, authenticated;
+
 create policy "Anyone can read the guitars"
   on public.guitars for select
   to anon, authenticated
