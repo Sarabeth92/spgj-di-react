@@ -92,3 +92,9 @@ host can serve. Two things to configure in the host:
   `VITE_SUPABASE_PUBLISHABLE_KEY`, read at build time;
 - a fallback from every path to `index.html`, so that `/guitars/3` opened
   directly reaches the React Router (`public/_redirects` does it on Netlify).
+
+## Enlaces
+
+- [Aplicación GuitarLA](https://guitarla-sara.netlify.app)
+- [Storybook](https://guitarla-sara-storybook.netlify.app)
+- [Documentación de la API (TypeDoc)](https://guitarla-sara-typedoc.netlify.app)
