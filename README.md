@@ -5,9 +5,9 @@ made: components, state, a cart that survives reloads, routes, a catalogue
 served by Supabase and a form that uploads images. It is the project of the
 React unit of the **Desarrollo de Interfaces** module.
 
-- **Live app**: https://guitarla-<your-name>.netlify.app
-- **Storybook**: https://guitarla-<your-name>-storybook.netlify.app
-- **API docs** (TypeDoc): https://guitarla-<your-name>-docs.netlify.app
+- **Live app:** https://guitarla-sara.netlify.app
+- **Storybook:** https://guitarla-sara-storybook.netlify.app
+- **API docs (TypeDoc):** https://guitarla-sara-typedoc.netlify.app
 
 ## Stack
 
